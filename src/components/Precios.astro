@@ -1,5 +1,5 @@
 ---
-// src/components/Precios.astro — Sección de precios con calculadora, planes de lanzamiento y tabla comparativa (Tramo 5.1, v3-premium)
+// src/components/Precios.astro — Sección de precios con calculadora, planes y tabla comparativa (Tramo 5.1, v3-premium)
 ---
 
 <section id="precios" aria-labelledby="precios-t">
@@ -13,13 +13,9 @@
     </p>
 
     <div class="launch-wrap">
-      <!-- TODO(semana 7-dic-2026): retirar código de la promoción Black Friday -->
-      <p class="bf-pill" data-bf-promo>
-        <span class="bf-dot" aria-hidden="true"></span><strong class="bf-kicker">Black Friday:</strong> si empiezas antes del 30 de noviembre, <strong>los 2 primeros meses son gratis</strong>.
-      </p>
       <p class="launch-pill">
-        <span class="launch-badge">−25 %</span>
-        <span>Precio de lanzamiento durante <strong>12 meses</strong> para los <strong>primeros clientes</strong></span>
+        <span class="launch-badge">3 meses gratis</span>
+        <span>si <strong>ya usas otro programa</strong> para el DeCA. Te lo dejamos montado para que compares.</span>
       </p>
     </div>
 
@@ -51,7 +47,7 @@
             DeCA al mes
           </div>
           <div>
-            <b id="nUnit">0,11&nbsp;€</b>
+            <b id="nUnit">0,08&nbsp;€</b>
             por DeCA
           </div>
         </div>
@@ -63,16 +59,15 @@
       <div class="res" aria-live="polite">
         <div class="lbl-row">
           <span class="lbl">TU PLAN</span>
-          <span class="res-badge" id="rBadge">Lanzamiento −25 %</span>
+          <span class="res-badge" id="rBadge">Primer mes gratis</span>
         </div>
         <div class="plan" id="rPlan">Almacén</div>
         <div class="price">
-          <b id="rPrecio">67&nbsp;€</b>
+          <b id="rPrecio">49&nbsp;€</b>
           <span id="rPer">/mes&nbsp;+&nbsp;IVA</span>
-          <s id="rLista">89&nbsp;€</s>
         </div>
         <div class="sub" id="rSub">Hasta 1.000 DeCA al mes</div>
-        <div class="after" id="rDespues">Después de 12 meses, 89&nbsp;€</div>
+        <div class="after" id="rDespues">Precio mantenido al menos 12 meses</div>
         <div class="cta">
           <a class="btn" href="#demo">Empezar el mes gratis →</a>
           <p>Sin tarjeta. Precios sin IVA.</p>
@@ -86,11 +81,10 @@
         <h3>Básico</h3>
         <p class="for">Hasta 15 cargas al día</p>
         <div class="p">
-          <b>37&nbsp;€</b>
+          <b>29&nbsp;€</b>
           <span>/mes&nbsp;+&nbsp;IVA</span>
-          <s>49&nbsp;€</s>
         </div>
-        <p class="after-plan">12 meses de lanzamiento, luego 49&nbsp;€</p>
+        <p class="after-plan">Precio mantenido al menos 12 meses</p>
         <p class="cap">Hasta 300 DeCA al mes</p>
         <ul>
           <li>Todo el muelle: importar, agrupar, matrícula por camión y emitir en bloque</li>
@@ -104,11 +98,10 @@
         <h3>Almacén</h3>
         <p class="for">Hasta 50 cargas al día</p>
         <div class="p">
-          <b>67&nbsp;€</b>
+          <b>49&nbsp;€</b>
           <span>/mes&nbsp;+&nbsp;IVA</span>
-          <s>89&nbsp;€</s>
         </div>
-        <p class="after-plan">12 meses de lanzamiento, luego 89&nbsp;€</p>
+        <p class="after-plan">Precio mantenido al menos 12 meses</p>
         <p class="cap">Hasta 1.000 DeCA al mes</p>
         <ul>
           <li>Todo lo del Básico</li>
@@ -122,11 +115,10 @@
         <h3>Campaña</h3>
         <p class="for">Hasta 100 cargas al día</p>
         <div class="p">
-          <b>104&nbsp;€</b>
+          <b>69&nbsp;€</b>
           <span>/mes&nbsp;+&nbsp;IVA</span>
-          <s>139&nbsp;€</s>
         </div>
-        <p class="after-plan">12 meses de lanzamiento, luego 139&nbsp;€</p>
+        <p class="after-plan">Precio mantenido al menos 12 meses</p>
         <p class="cap">Hasta 2.000 DeCA al mes</p>
         <ul>
           <li>Todo lo del Almacén</li>
@@ -166,9 +158,9 @@
           <thead>
             <tr>
               <th scope="col">Funciones</th>
-              <th scope="col">Básico<small>37&nbsp;€/mes · luego 49&nbsp;€</small></th>
-              <th scope="col">Almacén<small>67&nbsp;€/mes · luego 89&nbsp;€</small></th>
-              <th scope="col">Campaña<small>104&nbsp;€/mes · luego 139&nbsp;€</small></th>
+              <th scope="col">Básico<small>29&nbsp;€/mes</small></th>
+              <th scope="col">Almacén<small>49&nbsp;€/mes</small></th>
+              <th scope="col">Campaña<small>69&nbsp;€/mes</small></th>
             </tr>
           </thead>
           <tbody>
@@ -237,9 +229,9 @@
             </tr>
             <tr>
               <td>Lectura con IA de fotos y PDF escaneados<span class="soon">Pronto</span></td>
-              <td>20 al mes</td>
-              <td class="col-on">200 al mes</td>
-              <td>1.000 al mes</td>
+              <td><span class="dash" role="img" aria-label="No incluido">—</span></td>
+              <td class="col-on">Opcional</td>
+              <td>Incluida</td>
             </tr>
             <tr>
               <td>Informe mensual de uso y ahorro<span class="soon">Pronto</span></td>
@@ -250,8 +242,7 @@
           </tbody>
         </table>
       </div>
-      <!-- TODO(semana 7-dic-2026): retirar código de la promoción Black Friday -->
-      <p class="foot">Precios sin IVA (21 % aparte). Servicio exclusivo para empresas y profesionales. Precio de lanzamiento (−25 %) durante los primeros 12 meses para los primeros clientes.<span data-bf-promo> Black Friday: 2 meses gratis para solicitudes recibidas entre el 24 y el 30 de noviembre de 2026 (hora peninsular). Después se aplica el precio de lanzamiento durante 12 meses desde el primer pago.</span></p>
+      <p class="foot">Precios sin IVA (21 % aparte). Servicio exclusivo para empresas y profesionales. El precio con el que empiezas se mantiene al menos 12 meses desde el primer pago. Oferta de 3 meses gratis para empresas que ya usan otro programa para el DeCA; para el resto, el primer mes es gratis.</p>
     </div>
   </div>
 </section>
@@ -260,14 +251,13 @@
   interface PlanTier {
     n: string;
     m: number;
-    l: number;
     cap: number;
   }
 
   const PL: PlanTier[] = [
-    { n: 'Básico', m: 37, l: 49, cap: 300 },
-    { n: 'Almacén', m: 67, l: 89, cap: 1000 },
-    { n: 'Campaña', m: 104, l: 139, cap: 2000 }
+    { n: 'Básico', m: 29, cap: 300 },
+    { n: 'Almacén', m: 49, cap: 1000 },
+    { n: 'Campaña', m: 69, cap: 2000 }
   ];
 
   const mil = (n: number): string => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
@@ -309,7 +299,6 @@
 
       const rPlan = $('rPlan');
       const rPrecio = $('rPrecio');
-      const rLista = $('rLista');
       const rPer = $('rPer');
       const rSub = $('rSub');
       const rDespues = $('rDespues');
@@ -319,10 +308,6 @@
       if (i === 3) {
         if (rPlan) rPlan.textContent = 'A medida · desde 199\u00A0€';
         if (rPrecio) rPrecio.textContent = 'desde 199\u00A0€';
-        if (rLista) {
-          rLista.textContent = '';
-          rLista.style.display = 'none';
-        }
         if (rPer) rPer.textContent = '/mes\u00A0+\u00A0IVA';
         if (rSub) rSub.textContent = 'Más de 2.000 DeCA al mes';
         if (rDespues) rDespues.textContent = 'Presupuesto adaptado a tu volumen';
@@ -332,13 +317,9 @@
         const p = PL[i];
         if (rPlan) rPlan.textContent = p.n;
         if (rPrecio) rPrecio.textContent = p.m + '\u00A0€';
-        if (rLista) {
-          rLista.textContent = p.l + '\u00A0€';
-          rLista.style.display = 'inline';
-        }
         if (rPer) rPer.textContent = '/mes\u00A0+\u00A0IVA';
         if (rSub) rSub.textContent = 'Hasta ' + mil(p.cap) + ' DeCA al mes';
-        if (rDespues) rDespues.textContent = 'Después de 12 meses, ' + p.l + '\u00A0€';
+        if (rDespues) rDespues.textContent = 'Precio mantenido al menos 12 meses';
         if (nUnit) nUnit.textContent = eur(Number((p.m / d).toFixed(2)));
         if (fPlan) fPlan.textContent = 'Plan ' + p.n + ' · ' + p.m + '\u00A0€';
       }
@@ -403,7 +384,7 @@
     color: var(--palette-slate-600, #475569);
   }
 
-  /* Pastilla de lanzamiento bajo el subtítulo */
+  /* Pastilla de oferta de cambio bajo el subtítulo */
   .launch-wrap {
     margin-top: 24px;
     display: flex;
@@ -412,43 +393,9 @@
     gap: 10px;
   }
 
-  /* TODO(semana 7-dic-2026): retirar código de la promoción Black Friday */
-  .bf-pill {
-    display: inline-block;
-    max-width: 100%;
-    padding: 9px 18px;
-    border-radius: 999px;
-    background: var(--palette-slate-900, #0F172A);
-    border: 1px solid var(--palette-emerald-700, #047857);
-    box-shadow: 0 10px 24px -14px rgba(4, 120, 87, 0.55);
-    font-size: 14.5px;
-    line-height: 1.4;
-    color: var(--palette-slate-100, #F1F5F9);
-    text-align: center;
-    text-wrap: balance;
-  }
 
-  .bf-dot {
-    display: inline-block;
-    width: 8px;
-    height: 8px;
-    margin-right: 9px;
-    vertical-align: middle;
-    transform: translateY(-1px);
-    border-radius: 50%;
-    background: var(--palette-emerald-400, #34D399);
-    box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.2);
-  }
 
-  .bf-pill .bf-kicker {
-    color: var(--palette-emerald-300, #6EE7B7);
-    font-weight: 700;
-  }
 
-  .bf-pill strong:not(.bf-kicker) {
-    color: var(--palette-white, #FFFFFF);
-    font-weight: 700;
-  }
 
   .launch-pill {
     display: inline-flex;
@@ -670,15 +617,6 @@
     white-space: nowrap;
   }
 
-  .res .price s {
-    font-size: 24px;
-    font-weight: 600;
-    color: #065F46;
-    opacity: 0.65;
-    font-variant-numeric: tabular-nums;
-    margin-left: 4px;
-    white-space: nowrap;
-  }
 
   .res .sub {
     margin-top: 14px;
@@ -805,14 +743,6 @@
     white-space: nowrap;
   }
 
-  .pc .p s {
-    font-size: 20px;
-    font-weight: 600;
-    color: #64748B;
-    font-variant-numeric: tabular-nums;
-    margin-left: 4px;
-    white-space: nowrap;
-  }
 
   .pc .after-plan {
     margin-top: 8px;
@@ -1037,13 +967,6 @@
       font-size: 17px;
     }
 
-    /* TODO(semana 7-dic-2026): retirar código de la promoción Black Friday */
-    .bf-pill {
-      padding: 10px 16px;
-      border-radius: 18px;
-      font-size: 13.5px;
-      line-height: 1.45;
-    }
 
     .calc {
       grid-template-columns: 1fr;
